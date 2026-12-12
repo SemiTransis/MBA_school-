@@ -1,1 +1,1 @@
-# MBA_school-
+MBA School – Online Business Learning Platform
