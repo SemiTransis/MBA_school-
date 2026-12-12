@@ -1,2 +1,285 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A curated independent business education library for curious builders."><title>MBA School — Learn business. Build something.</title><link rel="stylesheet" href="css/style.css"><script type="module" src="js/app.js"></script></head><body><header><nav class="wrap"><a class="brand" href="#home"><span class="logo">M</span> MBA<span class="muted">School</span></a><div class="navlinks"><a href="#curriculum">Curriculum</a><a href="#libraries">Schools</a><a href="#support">Support</a></div><button id="theme" aria-label="Toggle color theme">◐</button></nav></header><main id="home"><section class="hero wrap"><div class="hero-copy"><span class="eyebrow"><i></i> THE INDEPENDENT BUSINESS CLASSROOM</span><h1>Learn business.<br><em>Build something.</em></h1><p>A self-paced business education, curated from world-class universities and startup educators. No admissions process. Just curiosity.</p><a class="primary" href="#curriculum">Explore curriculum ↗</a><a class="secondary" href="#libraries">Explore schools</a></div><div class="hero-art" aria-hidden="true"><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div><div class="orb">↗</div><span class="float f1">STRATEGY / 01</span><span class="float f2">LEARN → BUILD</span><span class="float f3">∞</span></div></section><section class="wrap stats"><div><strong>26</strong><span>Learning resources</span></div><div><strong>7</strong><span>Business disciplines</span></div><div><strong>5</strong><span>Learning libraries</span></div><div><strong>100%</strong><span>Self-paced</span></div></section><section class="wrap section" id="curriculum"><div class="section-head"><div><span class="eyebrow">01 / THE CURRICULUM</span><h2>Your business education.</h2><p>Explore by discipline, learn at your pace, and track your progress.</p></div><div class="progress"><span id="progress-label">0 / 26 completed</span><progress id="progress" max="26" value="0"></progress></div></div><div class="tools"><input id="search" type="search" placeholder="Search courses or schools…" aria-label="Search courses"><button id="saved" aria-pressed="false">☆ Saved</button></div><div id="filters" class="filters" aria-label="Filter by subject"></div><p id="count" class="muted" aria-live="polite"></p><div id="courses" class="course-grid"></div><noscript>Enable JavaScript to browse the curriculum.</noscript><p class="fine">External resources may change or charge for certificates or access. This is not an accredited MBA or an official university program.</p></section><section class="wrap section" id="libraries"><span class="eyebrow">02 / KEEP EXPLORING</span><h2>Learn from the source.</h2><p>Explore full catalogs from leading institutions.</p><div id="school-grid" class="school-grid"></div></section><section class="wrap section" id="support"><div class="support"><div><span class="eyebrow">03 / SUPPORT INDEPENDENT LEARNING</span><h2>Good ideas start<br>with a coffee.</h2><p>Enjoy this curated library? Support its continued development.</p><a id="coffee" class="coffee" href="https://www.buymeacoffee.com/" target="_blank" rel="noopener noreferrer">☕ Buy me a coffee ↗</a><p id="coffee-note" class="fine">Creator payment link has not been configured yet.</p></div><div class="cup" aria-hidden="true">☕</div></div></section></main><footer class="wrap"><span>MBA School · Learn independently.</span><span>Curated resources, not university affiliation.</span><a href="#home">Back to top ↑</a></footer>
-<script data-name="BMC-Widget" data-cfasync="false" src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js" data-id="harshanm37n" data-description="Support me on Buy me a coffee!" data-message="" data-color="#5F7FFF" data-position="Right" data-x_margin="18" data-y_margin="18"></script></body></html>   
+
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+
+    <meta name="description"
+          content="A curated independent business education library for curious builders.">
+
+    <title>MBA School — Learn business. Build something.</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script type="module" src="js/app.js"></script>
+</head>
+
+<body>
+
+    <header>
+        <nav class="wrap">
+
+            <a class="brand" href="#home">
+                <span class="logo">M</span>
+                MBA<span class="muted">School</span>
+            </a>
+
+            <div class="navlinks">
+                <a href="#curriculum">Curriculum</a>
+                <a href="#libraries">Schools</a>
+                <a href="#support">Support</a>
+            </div>
+
+            <button id="theme" aria-label="Toggle color theme">
+                ◐
+            </button>
+
+        </nav>
+    </header>
+
+    <main id="home">
+
+        <!-- Hero Section -->
+
+        <section class="hero wrap">
+
+            <div class="hero-copy">
+
+                <span class="eyebrow">
+                    <i></i> THE INDEPENDENT BUSINESS CLASSROOM
+                </span>
+
+                <h1>
+                    Learn business.<br>
+                    <em>Build something.</em>
+                </h1>
+
+                <p>
+                    A self-paced business education, curated from
+                    world-class universities and startup educators.
+                    No admissions process. Just curiosity.
+                </p>
+
+                <a class="primary" href="#curriculum">
+                    Explore curriculum ↗
+                </a>
+
+                <a class="secondary" href="#libraries">
+                    Explore schools
+                </a>
+
+            </div>
+
+            <div class="hero-art" aria-hidden="true">
+
+                <div class="orbit o1"></div>
+                <div class="orbit o2"></div>
+                <div class="orbit o3"></div>
+
+                <div class="orb">↗</div>
+
+                <span class="float f1">STRATEGY / 01</span>
+                <span class="float f2">LEARN → BUILD</span>
+                <span class="float f3">∞</span>
+
+            </div>
+
+        </section>
+
+        <!-- Statistics Section -->
+
+        <section class="wrap stats">
+
+            <div>
+                <strong>26</strong>
+                <span>Learning resources</span>
+            </div>
+
+            <div>
+                <strong>7</strong>
+                <span>Business disciplines</span>
+            </div>
+
+            <div>
+                <strong>5</strong>
+                <span>Learning libraries</span>
+            </div>
+
+            <div>
+                <strong>100%</strong>
+                <span>Self-paced</span>
+            </div>
+
+        </section>
+
+        <!-- Curriculum Section -->
+
+        <section class="wrap section" id="curriculum">
+
+            <div class="section-head">
+
+                <div>
+
+                    <span class="eyebrow">
+                        01 / THE CURRICULUM
+                    </span>
+
+                    <h2>Your business education.</h2>
+
+                    <p>
+                        Explore by discipline, learn at your pace,
+                        and track your progress.
+                    </p>
+
+                </div>
+
+                <div class="progress">
+
+                    <span id="progress-label">
+                        0 / 26 completed
+                    </span>
+
+                    <progress id="progress" max="26" value="0">
+                    </progress>
+
+                </div>
+
+            </div>
+
+            <div class="tools">
+
+                <input id="search"
+                       type="search"
+                       placeholder="Search courses or schools…"
+                       aria-label="Search courses">
+
+                <button id="saved" aria-pressed="false">
+                    ☆ Saved
+                </button>
+
+            </div>
+
+            <div id="filters"
+                 class="filters"
+                 aria-label="Filter by subject">
+            </div>
+
+            <p id="count"
+               class="muted"
+               aria-live="polite">
+            </p>
+
+            <div id="courses" class="course-grid"></div>
+
+            <noscript>
+                Enable JavaScript to browse the curriculum.
+            </noscript>
+
+            <p class="fine">
+                External resources may change or charge for
+                certificates or access. This is not an accredited
+                MBA or an official university program.
+            </p>
+
+        </section>
+
+        <!-- Learning Libraries Section -->
+
+        <section class="wrap section" id="libraries">
+
+            <span class="eyebrow">
+                02 / KEEP EXPLORING
+            </span>
+
+            <h2>Learn from the source.</h2>
+
+            <p>
+                Explore full catalogs from leading institutions.
+            </p>
+
+            <div id="school-grid" class="school-grid"></div>
+
+        </section>
+
+        <!-- Buy Me a Coffee Support Section -->
+
+        <section class="wrap section" id="support">
+
+            <div class="support">
+
+                <div>
+
+                    <span class="eyebrow">
+                        03 / SUPPORT INDEPENDENT LEARNING
+                    </span>
+
+                    <h2>
+                        Good ideas start<br>
+                        with a coffee.
+                    </h2>
+
+                    <p>
+                        Enjoy this curated library? Your support
+                        helps us maintain MBA School, add new learning
+                        resources, and keep business education
+                        accessible to everyone.
+                    </p>
+
+                    <a id="coffee"
+                       class="coffee"
+                       href="https://buymeacoffee.com/harshanm37n"
+                       target="_blank"
+                       rel="noopener noreferrer">
+                        ☕ Buy me a coffee ↗
+                    </a>
+
+                    <p id="coffee-note" class="fine">
+                        Support free education, one coffee at a time.
+                        Thank you for supporting MBA School!
+                    </p>
+
+                </div>
+
+                <div class="cup" aria-hidden="true">
+                    ☕
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer class="wrap">
+
+        <span>MBA School · Learn independently.</span>
+
+        <span>
+            Curated resources, not university affiliation.
+        </span>
+
+        <a href="#home">Back to top ↑</a>
+
+    </footer>
+
+    <!-- Official Buy Me a Coffee Floating Widget -->
+
+    <script
+        data-name="BMC-Widget"
+        data-cfasync="false"
+        src="https://cdnjs.buymeacoffee.com/1.0.0/widget.prod.min.js"
+        data-id="harshanm37n"
+        data-description="Support free business education!"
+        data-message="Help us keep MBA School accessible to everyone."
+        data-color="#FFDD00"
+        data-position="Right"
+        data-x_margin="18"
+        data-y_margin="18">
+    </script>
+
+</body>
+
+</html>
