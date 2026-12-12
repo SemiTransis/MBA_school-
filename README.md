@@ -1,4 +1,6 @@
-[# MBA School
+https://semitransis.github.io/MBA_school-/
+
+MBA School
 Independent, non-accredited business learning directory. No dependencies or build step.
 
 ## Run locally
