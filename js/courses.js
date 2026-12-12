@@ -1,0 +1,30 @@
+export const courses = [
+['Leadership','Foundations of Teamwork and Leadership','Wharton','https://www.youtube.com/watch?v=w_90Wi_XUaU'],
+['Marketing','Marketing Management','Wharton','https://www.youtube.com/playlist?list=PLRuWd0sgheSav3SFTszNWzVRqX-xQjE85'],
+['Economics','Microeconomics for Managers','MIT','https://www.youtube.com/playlist?list=PL56662B727E8C212A'],
+['Finance','Financial Theory','Yale','https://www.youtube.com/playlist?list=PLEDC55106E0BA18FC'],
+['Finance','Financial Markets','Yale','https://www.youtube.com/playlist?list=PL8FB14A2200B87185'],
+['Finance','Private Equity: Perspectives of Limited and General Partners','Wharton','https://www.youtube.com/watch?v=C51On8YmGCw&list=PLe9ZNVLFvAWS_LSrpHkLAfeVEp5FQvugm&index=1'],
+['Finance','Private Equity: The Consolidation Play and Due Diligence','Wharton','https://www.youtube.com/watch?v=thyxopgzG4k'],
+['Economics','Principles of Microeconomics','MIT','https://www.youtube.com/playlist?list=PLUl4u3cNGP62oJSoqb4Rf-vZMGUBe59G-'],
+['Economics','Game Theory','Yale','https://www.youtube.com/playlist?list=PL6EF60E1027E1A10B'],
+['Finance','Blockchain and Money','MIT','https://www.youtube.com/playlist?list=PLUl4u3cNGP63UUkfL0onkxF6MYgVa04Fn'],
+['Leadership','How to Speak','MIT','https://www.youtube.com/watch?v=Unzc731iCUY'],
+['Strategy','Growth through Acquisition','Wharton','https://youtu.be/p0Bx6UtherQ'],
+['Finance','Valuation Series','Aswath Damodaran / NYU Stern','https://m.youtube.com/watch?v=znmQ7oMiQrM'],
+['Leadership','Negotiation','Stanford','https://youtu.be/rCmvMDrCWjs'],
+['Operations','Supply Chain Management','MIT','https://youtu.be/IqmrNUoiy7g'],
+['Leadership','Human Resource Management','Independent resource','https://youtu.be/c8_avX9miag'],
+['Finance','Corporate Finance','Corporate Finance Institute','https://corporatefinanceinstitute.com/'],
+['Finance','Financial Management','IIT Roorkee','https://youtu.be/TgF2XvjquUU'],
+['Leadership','Organizational Culture','Stanford','https://youtu.be/WXxeWqlq2Tw'],
+['Operations','Operations Management','IIT Roorkee','https://youtu.be/_VJkKZFuRvE'],
+['Entrepreneurship','Startup School','Y Combinator','https://www.startupschool.org/'],
+['Entrepreneurship','Startup India Learning Program','Startup India / upGrad','https://t.co/coTC1tnTF0'],
+['Entrepreneurship','How to Build a Startup','External resource','https://t.co/x3yOkDvFEF'],
+['Entrepreneurship','Becoming an Entrepreneur','edX','https://www.edx.org/course/becoming-an-entrepreneur'],
+['Entrepreneurship','Entrepreneurship for Everyone','edX','https://www.edx.org/course/do-your-venture-entrepreneurship-for-everyone'],
+['Entrepreneurship','Antler Launch Academy','Antler','https://t.co/mO0kqRyTC6']
+].map(([category,title,school,url],i)=>({id:i+1,category,title,school,url}));
+export const libraries=[['Yale','https://oyc.yale.edu/courses'],['Harvard','https://online-learning.harvard.edu/'],['MIT','https://www.edx.org/school/mitx'],['Stanford','https://www.youtube.com/c/stanford'],['Y Combinator','https://www.startupschool.org/']];
+export const config={coffeeUrl:'',brand:'MBA School'};
